@@ -1,0 +1,13 @@
+gmd_web/
+  __init__.py
+  app.py
+  router.py
+  request.py
+  response.py
+  templates.py
+  cli.py
+  examples/hello.py
+  tests/test_core.py
+pyproject.toml
+requirements.txt   ← نئی
+wsgi.py            ← نئی
